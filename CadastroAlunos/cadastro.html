@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Alunos</title>
+</head>
+<body>
+
+    <h1>Cadastro de Alunos</h1>
+    <p>Abra o console (F12) para ver o resultado.</p>
+
+    <script>
+        let alunos = [
+            { nome: "Ana", idade: 18, curso: "Informática", nota: 8 },
+            { nome: "Carlos", idade: 20, curso: "Administração", nota: 5 },
+            { nome: "Mariana", idade: 19, curso: "Enfermagem", nota: 7 }
+        ];
+
+        // Mostrar informações
+        for (let i = 0; i < alunos.length; i++) {
+            console.log(
+                alunos[i].nome + " - " +
+                alunos[i].curso + " - Nota: " +
+                alunos[i].nota
+            );
+        }
+
+        // Mostrar aprovado/reprovado
+        for (let i = 0; i < alunos.length; i++) {
+            if (alunos[i].nota >= 7) {
+                console.log(alunos[i].nome + " está APROVADO");
+            } else {
+                console.log(alunos[i].nome + " está REPROVADO");
+            }
+        }
+    </script>
+
+</body>
+</html>
